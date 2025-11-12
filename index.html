@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Courage Library | Personalized Mentorship for Aspirants</title>
+  <meta name="description"
+    content="Courage Library Mentorship — a personalized space that helps government exam aspirants with mentorship, motivation, and strategic guidance for success." />
+  <meta name="keywords"
+    content="Courage Library, mentorship, guidance, motivation, SSC, NDA, UPSC, Banking, government exam preparation" />
+  <meta name="author" content="Courage Library" />
+  <link rel="icon" href="/images/logo.png" type="image/png">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: radial-gradient(circle at top left, #eef2ff 0%, #ffffff 60%);
+      overflow-x: hidden;
+    }
+
+    .brand-gradient {
+      background: linear-gradient(135deg, #1E40AF, #4F46E5);
+    }
+
+    .glass {
+      background: rgba(255, 255, 255, 0.8);
+      border-radius: 1.5rem;
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      box-shadow: 0 10px 50px rgba(79, 70, 229, 0.15);
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    .glass:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 60px rgba(79, 70, 229, 0.25);
+    }
+
+    .hero-text {
+      background: linear-gradient(to right, #1E40AF, #4F46E5);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .icon-bubble {
+      background: linear-gradient(135deg, #3b82f6, #6366f1);
+      color: white;
+      border-radius: 50%;
+      width: 70px;
+      height: 70px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2rem;
+      box-shadow: 0 10px 25px rgba(79, 70, 229, 0.3);
+      margin: 0 auto 1rem auto;
+      transition: transform 0.3s ease;
+    }
+
+    .icon-bubble:hover {
+      transform: translateY(-6px) rotate(6deg);
+    }
+
+    .fade-in {
+      animation: fadeIn 1.3s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .glow {
+      box-shadow: 0 0 35px rgba(99, 102, 241, 0.3);
+    }
+
+    .mentor-quote {
+      font-style: italic;
+      color: #4b5563;
+      font-size: 1.1rem;
+      line-height: 1.8;
+    }
+  </style>
+</head>
+
+<body class="text-gray-900">
+
+  <!-- Navbar -->
+  <nav class="bg-white/80 backdrop-blur-xl sticky top-0 z-50 shadow-md">
+    <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
+      <a class="flex items-center space-x-2" href="index.html">
+        <img src="/images/logo.png" alt="Logo" class="w-8 h-8">
+        <span class="text-3xl font-bold text-blue-700 cursor-pointer">Courage Library</span>
+      </a>
+      <div class="hidden md:flex space-x-8 items-center">
+        <a href="about.html" class="hover:text-blue-600">About</a>
+        <a href="mentorship.html" class="hover:text-blue-600">Mentorship</a>
+        <a href="blog.html" class="hover:text-blue-600">Blog</a>
+        <a href="contact.html" class="hover:text-blue-600">Contact</a>
+        <a href="https://www.couragelibrary.in" target="_blank"
+          class="bg-gradient-to-r from-blue-600 to-indigo-600 text-white px-5 py-2 rounded-full shadow-md hover:scale-105 transition">
+          Visit Courses
+        </a>
+      </div>
+      <button id="menu-btn" class="md:hidden text-2xl text-blue-700">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+
+    <div id="mobile-menu" class="hidden bg-white border-t border-gray-200 px-4 py-3 space-y-3 md:hidden">
+      <a href="about.html" class="block hover:text-blue-600">About</a>
+      <a href="mentorship.html" class="block hover:text-blue-600">Mentorship</a>
+      <a href="blog.html" class="block hover:text-blue-600">Blog</a>
+      <a href="contact.html" class="block hover:text-blue-600">Contact</a>
+      <a href="https://www.couragelibrary.in" target="_blank"
+        class="block text-center bg-gradient-to-r from-blue-600 to-indigo-600 text-white px-5 py-2 rounded-full shadow-md">
+        Visit Courses
+      </a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="relative text-center py-20 md:py-28 fade-in">
+    <div class="absolute inset-0 brand-gradient opacity-10 blur-3xl"></div>
+    <div class="relative z-10 max-w-3xl mx-auto px-6">
+      <h1 class="text-4xl md:text-6xl font-extrabold hero-text mb-6 leading-tight">
+        Mentorship That Inspires Growth
+      </h1>
+      <p class="text-lg md:text-xl text-gray-700 mb-8">
+        Courage Library Mentorship connects you with the guidance, mindset, and structure you need to transform effort
+        into achievement.
+      </p>
+      <a href="https://www.couragelibrary.in" target="_blank"
+        class="inline-block bg-gradient-to-r from-blue-700 to-indigo-700 text-white px-8 py-3 rounded-full font-semibold shadow-lg hover:scale-105 transition glow">
+        Explore Self-Paced Courses →
+      </a>
+    </div>
+  </section>
+
+  <!-- Why Choose Courage Library -->
+  <section class="py-16 px-6 md:px-12 lg:px-20 text-center">
+    <h2 class="text-3xl font-semibold text-blue-700 mb-12">Why Aspirants Choose Courage Library</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+      <div class="glass p-8 fade-in">
+        <div class="icon-bubble"><i class="fa-solid fa-user-graduate"></i></div>
+        <h3 class="text-xl font-semibold mb-3">1:1 Mentor Connect</h3>
+        <p class="text-gray-700">Get guidance directly from experienced mentors who understand your exams, strengths,
+          and struggles.</p>
+      </div>
+      <div class="glass p-8 fade-in">
+        <div class="icon-bubble"><i class="fa-solid fa-heart"></i></div>
+        <h3 class="text-xl font-semibold mb-3">Motivation that Lasts</h3>
+        <p class="text-gray-700">Because discipline fades when hope fades — we help you rebuild both, step by step.</p>
+      </div>
+      <div class="glass p-8 fade-in">
+        <div class="icon-bubble"><i class="fa-solid fa-compass"></i></div>
+        <h3 class="text-xl font-semibold mb-3">Strategic Roadmap</h3>
+        <p class="text-gray-700">Study plans designed around your goals, not just your syllabus. Every week has
+          direction and accountability.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Letter from Mentor -->
+  <section class="py-16 px-6 md:px-12 lg:px-24 fade-in">
+    <div class="max-w-5xl mx-auto glass p-10 text-center">
+      <h2 class="text-3xl font-semibold text-blue-700 mb-6">A Message from Your Mentors</h2>
+      <p class="mentor-quote mb-6">
+        “We’ve seen what it feels like to study alone — when your hard work goes unseen, when results take too long.
+        That’s why Courage Library exists.
+        We’re here to remind you: your consistency is enough, your courage is real, and your growth is inevitable.”
+      </p>
+      <p class="text-gray-700 font-medium">— Team Courage Library</p>
+    </div>
+  </section>
+
+  <!-- Coming Soon -->
+  <section class="text-center py-20 fade-in">
+    <h3 class="text-2xl md:text-3xl font-semibold text-blue-700 mb-3">Mentorship Platform — Coming Soon</h3>
+    <p class="text-gray-700 max-w-xl mx-auto mb-6">
+      We’re building an interactive mentorship platform with sessions, planners, and motivational spaces for aspirants
+      like you.
+    </p>
+    <a href="https://www.couragelibrary.in" target="_blank"
+      class="bg-gradient-to-r from-blue-600 to-indigo-600 text-white px-8 py-3 rounded-full shadow-md hover:scale-105 transition">
+      Visit CourageLibrary.in →
+    </a>
+  </section>
+
+  <!-- Footer -->
+  <footer class="brand-gradient text-gray-100 py-6 fade-in">
+    <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center">
+      <p class="mb-4 md:mb-0 text-center md:text-left">&copy; 2025 Courage Library. All rights reserved.</p>
+      <div class="flex space-x-6 justify-center md:justify-end text-2xl">
+        <a href="https://www.facebook.com/people/Courage-Library/61561969000820" target="_blank"
+          class="hover:text-white"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://x.com/CourageLibrary" target="_blank" class="hover:text-white"><i
+            class="fab fa-twitter"></i></a>
+        <a href="https://www.linkedin.com/company/courage-library" target="_blank" class="hover:text-white"><i
+            class="fab fa-linkedin-in"></i></a>
+        <a href="https://www.instagram.com/couragelibrary1" target="_blank" class="hover:text-white"><i
+            class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("menu-btn").addEventListener("click", () => {
+      document.getElementById("mobile-menu").classList.toggle("hidden");
+    });
+  </script>
+
+  <!-- Popup Overlay -->
+  <div id="coursePopup" class="fixed inset-0 bg-black/60 hidden justify-center items-center z-50">
+    <div
+      class="bg-white/90 backdrop-blur-xl rounded-3xl p-8 md:p-10 max-w-lg w-[90%] shadow-2xl border border-indigo-200 relative animate-fadein">
+
+      <!-- Close Button -->
+      <button id="closePopup" class="absolute top-3 right-4 text-gray-600 hover:text-red-600 text-2xl transition">
+        &times;
+      </button>
+
+      <!-- Popup Content -->
+      <div class="text-center">
+        <div
+          class="mx-auto w-16 h-16 bg-gradient-to-r from-blue-600 to-indigo-600 rounded-full flex items-center justify-center text-white text-3xl mb-4 shadow-lg">
+          <i class="fa-solid fa-book-open"></i>
+        </div>
+
+        <h2 class="text-2xl md:text-3xl font-bold text-blue-700 mb-3">Explore Self-Paced Learning</h2>
+        <p class="text-gray-700 text-base leading-relaxed mb-6">
+          Looking for <strong>SSC, NDA, Banking, or Delhi Police courses?</strong><br>
+          <strong>Courage Library</strong> offers expert-designed <em>self-paced courses</em> —
+          so you can study anytime, anywhere, with structured plans and real mentorship.
+        </p>
+
+        <a href="https://www.couragelibrary.in" target="_blank"
+          class="inline-block bg-gradient-to-r from-blue-700 to-indigo-700 text-white px-8 py-3 rounded-full shadow-lg hover:scale-110 transform transition font-semibold">
+          Visit CourageLibrary.in →
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Popup Script -->
+  <script>
+    // Show popup automatically after 2 seconds
+    window.addEventListener('load', () => {
+      setTimeout(() => {
+        document.getElementById('coursePopup').classList.remove('hidden');
+        document.getElementById('coursePopup').classList.add('flex');
+      }, 2000);
+    });
+
+    // Close popup on button click or background click
+    document.getElementById('closePopup').addEventListener('click', () => {
+      document.getElementById('coursePopup').classList.add('hidden');
+    });
+
+    document.getElementById('coursePopup').addEventListener('click', (e) => {
+      if (e.target.id === 'coursePopup') {
+        document.getElementById('coursePopup').classList.add('hidden');
+      }
+    });
+  </script>
+
+  <!-- Popup Animation -->
+  <style>
+    @keyframes popupIn {
+      from {
+        opacity: 0;
+        transform: scale(0.8);
+      }
+
+      to {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+
+    .animate-fadein {
+      animation: popupIn 0.4s ease-in-out;
+    }
+  </style>
+
+
+</body>
+
+</html>
